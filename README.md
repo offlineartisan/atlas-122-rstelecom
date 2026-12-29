@@ -1,10 +1,16 @@
 # atlas-122-rstelecom
 
-Mangles audio through real Mu-Law, A-Law 8-bit & GSM 06.10 telephony codecs with glitch FX
+**Wire exchange** · Recreate telephone bandwidth and companding.
+
+![Atlas 122 Wire exchange CLAP editor with Codec, Clock, Dropouts and Blend controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [reillypascal/RSTelecom](https://github.com/reillypascal/RSTelecom) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Mangles audio through real Mu-Law, A-Law 8-bit & GSM 06.10 telephony codecs with glitch FX
 
 ## Download (Linux & macOS CLAP)
 
