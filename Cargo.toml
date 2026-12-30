@@ -1,6 +1,6 @@
 [package]
 name = "atlas-122-rstelecom"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Mangles audio through real Mu-Law, A-Law 8-bit & GSM 06.10 telephony codecs with glitch FX"
